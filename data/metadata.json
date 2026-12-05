@@ -1,0 +1,936 @@
+{
+  "meta": {
+    "source": "Mercor US Benchmark Map (https://www.mercor.com/research/labor-index/benchmark-map/)",
+    "taxonomy": "US Department of Labor O*NET 30.0",
+    "attribution_notice": "Independent open-source mapping skill by October (https://github.com/october-dev/benchmark-map). Not affiliated with or endorsed by Mercor.",
+    "snapshot_utc": "2026-12-05T10:40:55Z",
+    "counts": {
+      "benchmarks": 29,
+      "families": 22,
+      "zero_coverage_families_at_5": 6,
+      "occupations_total": 923,
+      "occupations_covered_index_ge_5": 208,
+      "occupations_covered_index_ge_1": 432,
+      "occupations_covered_apex_ge_5": 34,
+      "occupations_covered_apex_ge_1": 122,
+      "tasks_total": 18797,
+      "tasks_covered_index_ge_5": 924,
+      "tasks_covered_index_ge_1": 2814,
+      "tasks_covered_apex_ge_5": 101,
+      "tasks_covered_apex_ge_1": 430,
+      "working_hours_low_or_no_coverage_headline": "90%"
+    },
+    "broad_benchmarks": [
+      "$OneMillion-Bench",
+      "Agents' Last Exam",
+      "GDPval"
+    ],
+    "expert_review_validation": {
+      "items": 1013,
+      "judgements": 1763,
+      "meanCandidates": 3.119447186574531,
+      "firstChoiceRight": 0.7674418604651163,
+      "listedRight": 0.8536585365853658,
+      "replaced": 410,
+      "replacedListed": 152,
+      "verdicts": [
+        {
+          "key": "accept",
+          "label": "Accepted as proposed",
+          "n": 1352,
+          "listed": null
+        },
+        {
+          "key": "same_occ",
+          "label": "Right occupation, different task",
+          "n": 227,
+          "listed": 119
+        },
+        {
+          "key": "same_fam",
+          "label": "Right job family, different occupation",
+          "n": 97,
+          "listed": 19
+        },
+        {
+          "key": "other_fam",
+          "label": "Reassigned to another job family",
+          "n": 85,
+          "listed": 14
+        },
+        {
+          "key": "none_supplied",
+          "label": "No candidate offered; reviewer supplied one",
+          "n": 1,
+          "listed": 0
+        },
+        {
+          "key": "none_confirmed",
+          "label": "No candidate offered; reviewer confirmed none exists",
+          "n": 1,
+          "listed": null
+        }
+      ],
+      "firstRating": {
+        "total": {
+          "n": 1013,
+          "firstChoice": 0.7788746298124383,
+          "listed": 0.8558736426456071,
+          "segs": [
+            {
+              "key": "accept",
+              "n": 789
+            },
+            {
+              "key": "listed",
+              "n": 78
+            },
+            {
+              "key": "adjust",
+              "n": 106
+            },
+            {
+              "key": "fam",
+              "n": 40
+            },
+            {
+              "key": "none",
+              "n": 0
+            }
+          ]
+        },
+        "byBenchmark": [
+          {
+            "name": "APEX-1",
+            "n": 398,
+            "firstChoice": 0.7663316582914573,
+            "listed": 0.8391959798994975,
+            "segs": [
+              {
+                "key": "accept",
+                "n": 305
+              },
+              {
+                "key": "listed",
+                "n": 29
+              },
+              {
+                "key": "adjust",
+                "n": 53
+              },
+              {
+                "key": "fam",
+                "n": 11
+              },
+              {
+                "key": "none",
+                "n": 0
+              }
+            ],
+            "domains": "Law, Medicine, Finance, Consulting"
+          },
+          {
+            "name": "APEX-Agents",
+            "n": 445,
+            "firstChoice": 0.7932584269662921,
+            "listed": 0.8561797752808988,
+            "segs": [
+              {
+                "key": "accept",
+                "n": 353
+              },
+              {
+                "key": "listed",
+                "n": 28
+              },
+              {
+                "key": "adjust",
+                "n": 42
+              },
+              {
+                "key": "fam",
+                "n": 22
+              },
+              {
+                "key": "none",
+                "n": 0
+              }
+            ],
+            "domains": "Law, Finance, Consulting"
+          },
+          {
+            "name": "APEX-Accounting",
+            "n": 170,
+            "firstChoice": 0.7705882352941177,
+            "listed": 0.8941176470588236,
+            "segs": [
+              {
+                "key": "accept",
+                "n": 131
+              },
+              {
+                "key": "listed",
+                "n": 21
+              },
+              {
+                "key": "adjust",
+                "n": 11
+              },
+              {
+                "key": "fam",
+                "n": 7
+              },
+              {
+                "key": "none",
+                "n": 0
+              }
+            ],
+            "domains": "Accounting"
+          }
+        ]
+      }
+    }
+  },
+  "benchmarks": [
+    {
+      "name": "APEX-Accounting",
+      "released": "2026-07",
+      "institution": "Mercor",
+      "institution_full": "Mercor, Ramp",
+      "families": [
+        "Business and Financial Operations",
+        "Office and Administrative Support"
+      ],
+      "public_tasks": 10,
+      "grading": "LLM judge (rubric)",
+      "link": "https://www.mercor.com/apex/apex-accounting-leaderboard/"
+    },
+    {
+      "name": "tau2-Bench Telecom",
+      "released": "2025-06",
+      "institution": "Sierra",
+      "institution_full": "Sierra, University of Toronto, Vector Institute",
+      "families": [
+        "Office and Administrative Support"
+      ],
+      "public_tasks": 114,
+      "grading": "Programmatic",
+      "link": "https://arxiv.org/abs/2506.07982"
+    },
+    {
+      "name": "tau3-Banking",
+      "released": "2026-03",
+      "institution": "Sierra",
+      "institution_full": "Sierra, Princeton University",
+      "families": [
+        "Office and Administrative Support",
+        "Business and Financial Operations"
+      ],
+      "public_tasks": 97,
+      "grading": "Programmatic",
+      "link": "https://sierra.ai/blog/bench-advancing-agent-benchmarking-to-knowledge-and-voice"
+    },
+    {
+      "name": "CRMArena-Pro",
+      "released": "2025-05",
+      "institution": "Salesforce AI Research",
+      "institution_full": "Salesforce AI Research",
+      "families": [
+        "Sales and Related",
+        "Office and Administrative Support",
+        "Business and Financial Operations"
+      ],
+      "public_tasks": 4280,
+      "grading": "Hybrid",
+      "link": "https://arxiv.org/abs/2505.18878"
+    },
+    {
+      "name": "AssetOpsBench",
+      "released": "2025-06",
+      "institution": "IBM Research",
+      "institution_full": "IBM Research, University of South Carolina, Steel Authority of India",
+      "families": [
+        "Installation, Maintenance, and Repair"
+      ],
+      "public_tasks": 467,
+      "grading": "Hybrid",
+      "link": "https://ibm.github.io/AssetOpsBench/"
+    },
+    {
+      "name": "PHMForge",
+      "released": "2026-04",
+      "institution": "Columbia, Georgia Tech and IBM",
+      "institution_full": "Columbia University, Georgia Institute of Technology, IBM",
+      "families": [
+        "Architecture and Engineering",
+        "Installation, Maintenance, and Repair"
+      ],
+      "public_tasks": 75,
+      "grading": "Programmatic",
+      "link": "https://github.com/DeveloperMindset123/PHMForge-A-Scenario-Driven-Agentic-Benchmark-for-Industrial-Asset-Lifecycle-Maintenance"
+    },
+    {
+      "name": "Harvey LAB",
+      "released": "2026-05",
+      "institution": "Harvey",
+      "institution_full": "Harvey",
+      "families": [
+        "Legal"
+      ],
+      "public_tasks": 2010,
+      "grading": "LLM judge (rubric)",
+      "link": "https://github.com/harveyai/harvey-labs"
+    },
+    {
+      "name": "AEC-Bench",
+      "released": "2026-03",
+      "institution": "Nomic AI",
+      "institution_full": "Nomic AI, Aurecon",
+      "families": [
+        "Architecture and Engineering",
+        "Construction and Extraction",
+        "Management"
+      ],
+      "public_tasks": 196,
+      "grading": "Programmatic",
+      "link": "https://arxiv.org/abs/2603.29199"
+    },
+    {
+      "name": "PhysicianBench",
+      "released": "2026-05",
+      "institution": "Stanford HealthRex",
+      "institution_full": "Stanford HealthRex",
+      "families": [
+        "Healthcare Practitioners and Technical"
+      ],
+      "public_tasks": 100,
+      "grading": "Hybrid",
+      "link": "https://arxiv.org/abs/2605.02240"
+    },
+    {
+      "name": "PRBench",
+      "released": "2025-11",
+      "institution": "Scale AI",
+      "institution_full": "Scale AI",
+      "families": [
+        "Business and Financial Operations",
+        "Legal"
+      ],
+      "public_tasks": 1100,
+      "grading": "LLM judge (rubric)",
+      "link": "https://labs.scale.com/papers/prbench"
+    },
+    {
+      "name": "CadEval",
+      "released": "2025-04",
+      "institution": "Will Patrick (independent)",
+      "institution_full": "Will Patrick (independent; no affiliation stated). Results also hosted on Epoch AI's Benchmarking Hub",
+      "families": [
+        "Architecture and Engineering"
+      ],
+      "public_tasks": 25,
+      "grading": "Programmatic",
+      "link": "https://github.com/wgpatrick/cadeval"
+    },
+    {
+      "name": "Graphic-Design-Bench",
+      "released": "2026-04",
+      "institution": "Lica",
+      "institution_full": "Lica",
+      "families": [
+        "Arts, Design, Entertainment, Sports, and Media"
+      ],
+      "public_tasks": 33786,
+      "grading": "Hybrid",
+      "link": "https://arxiv.org/abs/2604.04192"
+    },
+    {
+      "name": "CARE-Bench",
+      "released": "2025-11",
+      "institution": "Harbin Institute of Technology and iFLYTEK",
+      "institution_full": "Harbin Institute of Technology, iFLYTEK",
+      "families": [
+        "Community and Social Service",
+        "Life, Physical, and Social Science"
+      ],
+      "public_tasks": 500,
+      "grading": "LLM judge (rubric)",
+      "link": "https://arxiv.org/abs/2511.09407"
+    },
+    {
+      "name": "Terminal-Bench 2.1",
+      "released": "2026-05",
+      "institution": "Laude Institute",
+      "institution_full": "Laude Institute, Stanford University, Snorkel AI, Anthropic",
+      "families": [
+        "Computer and Mathematical"
+      ],
+      "public_tasks": 89,
+      "grading": "Programmatic",
+      "link": "https://www.tbench.ai/news/terminal-bench-2-1"
+    },
+    {
+      "name": "EnterpriseOps-Gym",
+      "released": "2026-03",
+      "institution": "ServiceNow",
+      "institution_full": "ServiceNow AI Research, Mila – Quebec AI Institute, Université de Montréal",
+      "families": [
+        "Office and Administrative Support",
+        "Computer and Mathematical",
+        "Business and Financial Operations"
+      ],
+      "public_tasks": 649,
+      "grading": "Programmatic",
+      "link": "https://enterpriseops-gym.github.io/"
+    },
+    {
+      "name": "ALE-Bench",
+      "released": "2025-06",
+      "institution": "Sakana AI and AtCoder",
+      "institution_full": "Sakana AI, AtCoder, The University of Tokyo",
+      "families": [
+        "Computer and Mathematical"
+      ],
+      "public_tasks": 40,
+      "grading": "Programmatic",
+      "link": "https://sakana.ai/ale-bench/"
+    },
+    {
+      "name": "TeachArena",
+      "released": "2026-07",
+      "institution": "HKUST and Qwen Team Alibaba",
+      "institution_full": "HKUST and Qwen Team Alibaba",
+      "families": [
+        "Educational Instruction and Library"
+      ],
+      "public_tasks": 354,
+      "grading": "Hybrid",
+      "link": "https://huggingface.co/datasets/CinderD/TeachArena"
+    },
+    {
+      "name": "SWE-bench Verified",
+      "released": "2024-08",
+      "institution": "OpenAI and Princeton University",
+      "institution_full": "Verified subset built by OpenAI with the SWE-bench authors (Princeton University)",
+      "families": [
+        "Computer and Mathematical"
+      ],
+      "public_tasks": 500,
+      "grading": "Programmatic",
+      "link": "https://www.swebench.com/verified.html"
+    },
+    {
+      "name": "The Agent Company",
+      "released": "2024-12",
+      "institution": "Carnegie Mellon University",
+      "institution_full": "Carnegie Mellon University, Duke University",
+      "families": [
+        "Computer and Mathematical",
+        "Business and Financial Operations",
+        "Office and Administrative Support"
+      ],
+      "public_tasks": 175,
+      "grading": "Hybrid",
+      "link": "https://the-agent-company.com"
+    },
+    {
+      "name": "SWE-Lancer",
+      "released": "2025-02",
+      "institution": "OpenAI",
+      "institution_full": "OpenAI",
+      "families": [
+        "Computer and Mathematical",
+        "Management"
+      ],
+      "public_tasks": 463,
+      "grading": "Hybrid",
+      "link": "https://arxiv.org/abs/2502.12115"
+    },
+    {
+      "name": "APEX-Agents",
+      "released": "2026-01",
+      "institution": "Mercor",
+      "institution_full": "Mercor",
+      "families": [
+        "Business and Financial Operations",
+        "Legal"
+      ],
+      "public_tasks": 480,
+      "grading": "LLM judge (rubric)",
+      "link": "https://www.mercor.com/blog/introducing-apex-agents/"
+    },
+    {
+      "name": "GDPval",
+      "released": "2025-09",
+      "institution": "OpenAI",
+      "institution_full": "OpenAI",
+      "families": [
+        "Broad / cross-occupational"
+      ],
+      "public_tasks": 220,
+      "grading": "Human expert",
+      "link": "https://openai.com/index/gdpval/"
+    },
+    {
+      "name": "SciCode",
+      "released": "2024-07",
+      "institution": "UIUC",
+      "institution_full": "UIUC, CMU, Princeton and others (30 authors)",
+      "families": [
+        "Life, Physical, and Social Science",
+        "Computer and Mathematical"
+      ],
+      "public_tasks": 341,
+      "grading": "Programmatic",
+      "link": "https://scicode-bench.github.io/"
+    },
+    {
+      "name": "APEX-1",
+      "released": "2025-09",
+      "institution": "Mercor",
+      "institution_full": "Mercor, with co-authors from Harvard Law School and Scripps Research (track advisors)",
+      "families": [
+        "Business and Financial Operations",
+        "Legal",
+        "Healthcare Practitioners and Technical"
+      ],
+      "public_tasks": 100,
+      "grading": "LLM judge (rubric)",
+      "link": "https://www.mercor.com/apex/apex-v1-leaderboard/"
+    },
+    {
+      "name": "$OneMillion-Bench",
+      "released": "2026-03",
+      "institution": "Humanlaya",
+      "institution_full": "Humanlaya, BIGAI, xbench, M-A-P",
+      "families": [
+        "Broad / cross-occupational"
+      ],
+      "public_tasks": 200,
+      "grading": "LLM judge (rubric)",
+      "link": "https://xbench.org/profession/onemillion"
+    },
+    {
+      "name": "Agents' Last Exam",
+      "released": "2026-06",
+      "institution": "UC Berkeley RDI",
+      "institution_full": "UC Berkeley RDI, RDI Foundation",
+      "families": [
+        "Broad / cross-occupational"
+      ],
+      "public_tasks": 152,
+      "grading": "Hybrid",
+      "link": "https://agents-last-exam.org"
+    },
+    {
+      "name": "SpreadsheetBench 2",
+      "released": "2026-03",
+      "institution": "Renmin University, AfterQuery, and others",
+      "institution_full": "Renmin University of China, Aptura AI, Shortcut AI, AfterQuery",
+      "families": [
+        "Business and Financial Operations",
+        "Office and Administrative Support"
+      ],
+      "public_tasks": 321,
+      "grading": "Hybrid",
+      "link": "https://arxiv.org/abs/2606.29955"
+    },
+    {
+      "name": "AutomationBench",
+      "released": "2026-04",
+      "institution": "Zapier",
+      "institution_full": "Zapier",
+      "families": [
+        "Business and Financial Operations",
+        "Office and Administrative Support",
+        "Sales and Related"
+      ],
+      "public_tasks": 600,
+      "grading": "Programmatic",
+      "link": "https://zapier.com/blog/introducing-automationbench/"
+    },
+    {
+      "name": "APEX-SWE",
+      "released": "2026-01",
+      "institution": "Mercor",
+      "institution_full": "Mercor, Cognition",
+      "families": [
+        "Computer and Mathematical"
+      ],
+      "public_tasks": 50,
+      "grading": "Programmatic",
+      "link": "https://www.mercor.com/apex/apex-swe-leaderboard/"
+    }
+  ],
+  "families": [
+    {
+      "name": "Production",
+      "occupation_count": 107,
+      "occupations_covered_at_5": 5,
+      "occupations_covered_at_1": 14,
+      "occupations_apex_at_5": 0,
+      "occupation_coverage_share_at_5": 0.0467,
+      "total_tasks": 2117,
+      "tasks_covered_at_5": 8,
+      "tasks_covered_at_1": 44,
+      "tasks_apex_at_5": 0,
+      "task_coverage_share_at_5": 0.0038,
+      "domain_benchmarks": []
+    },
+    {
+      "name": "Healthcare Practitioners and Technical",
+      "occupation_count": 89,
+      "occupations_covered_at_5": 12,
+      "occupations_covered_at_1": 47,
+      "occupations_apex_at_5": 5,
+      "occupation_coverage_share_at_5": 0.1348,
+      "total_tasks": 1722,
+      "tasks_covered_at_5": 57,
+      "tasks_covered_at_1": 290,
+      "tasks_apex_at_5": 15,
+      "task_coverage_share_at_5": 0.0331,
+      "domain_benchmarks": [
+        "APEX-1",
+        "PhysicianBench"
+      ]
+    },
+    {
+      "name": "Educational Instruction and Library",
+      "occupation_count": 62,
+      "occupations_covered_at_5": 9,
+      "occupations_covered_at_1": 28,
+      "occupations_apex_at_5": 0,
+      "occupation_coverage_share_at_5": 0.1452,
+      "total_tasks": 1636,
+      "tasks_covered_at_5": 33,
+      "tasks_covered_at_1": 119,
+      "tasks_apex_at_5": 0,
+      "task_coverage_share_at_5": 0.0202,
+      "domain_benchmarks": [
+        "TeachArena"
+      ]
+    },
+    {
+      "name": "Construction and Extraction",
+      "occupation_count": 61,
+      "occupations_covered_at_5": 2,
+      "occupations_covered_at_1": 3,
+      "occupations_apex_at_5": 0,
+      "occupation_coverage_share_at_5": 0.0328,
+      "total_tasks": 1141,
+      "tasks_covered_at_5": 3,
+      "tasks_covered_at_1": 6,
+      "tasks_apex_at_5": 0,
+      "task_coverage_share_at_5": 0.0026,
+      "domain_benchmarks": [
+        "AEC-Bench"
+      ]
+    },
+    {
+      "name": "Life, Physical, and Social Science",
+      "occupation_count": 60,
+      "occupations_covered_at_5": 15,
+      "occupations_covered_at_1": 37,
+      "occupations_apex_at_5": 2,
+      "occupation_coverage_share_at_5": 0.25,
+      "total_tasks": 1227,
+      "tasks_covered_at_5": 53,
+      "tasks_covered_at_1": 180,
+      "tasks_apex_at_5": 2,
+      "task_coverage_share_at_5": 0.0432,
+      "domain_benchmarks": [
+        "CARE-Bench",
+        "SciCode"
+      ]
+    },
+    {
+      "name": "Architecture and Engineering",
+      "occupation_count": 56,
+      "occupations_covered_at_5": 19,
+      "occupations_covered_at_1": 39,
+      "occupations_apex_at_5": 0,
+      "occupation_coverage_share_at_5": 0.3393,
+      "total_tasks": 1245,
+      "tasks_covered_at_5": 56,
+      "tasks_covered_at_1": 219,
+      "tasks_apex_at_5": 0,
+      "task_coverage_share_at_5": 0.045,
+      "domain_benchmarks": [
+        "AEC-Bench",
+        "CadEval",
+        "PHMForge"
+      ]
+    },
+    {
+      "name": "Management",
+      "occupation_count": 56,
+      "occupations_covered_at_5": 21,
+      "occupations_covered_at_1": 40,
+      "occupations_apex_at_5": 1,
+      "occupation_coverage_share_at_5": 0.375,
+      "total_tasks": 1214,
+      "tasks_covered_at_5": 74,
+      "tasks_covered_at_1": 298,
+      "tasks_apex_at_5": 1,
+      "task_coverage_share_at_5": 0.061,
+      "domain_benchmarks": [
+        "AEC-Bench",
+        "SWE-Lancer"
+      ]
+    },
+    {
+      "name": "Transportation and Material Moving",
+      "occupation_count": 52,
+      "occupations_covered_at_5": 1,
+      "occupations_covered_at_1": 11,
+      "occupations_apex_at_5": 0,
+      "occupation_coverage_share_at_5": 0.0192,
+      "total_tasks": 917,
+      "tasks_covered_at_5": 1,
+      "tasks_covered_at_1": 21,
+      "tasks_apex_at_5": 0,
+      "task_coverage_share_at_5": 0.0011,
+      "domain_benchmarks": []
+    },
+    {
+      "name": "Office and Administrative Support",
+      "occupation_count": 51,
+      "occupations_covered_at_5": 21,
+      "occupations_covered_at_1": 38,
+      "occupations_apex_at_5": 1,
+      "occupation_coverage_share_at_5": 0.4118,
+      "total_tasks": 971,
+      "tasks_covered_at_5": 83,
+      "tasks_covered_at_1": 251,
+      "tasks_apex_at_5": 3,
+      "task_coverage_share_at_5": 0.0855,
+      "domain_benchmarks": [
+        "APEX-Accounting",
+        "AutomationBench",
+        "CRMArena-Pro",
+        "EnterpriseOps-Gym",
+        "SpreadsheetBench 2",
+        "The Agent Company",
+        "tau2-Bench Telecom",
+        "tau3-Banking"
+      ]
+    },
+    {
+      "name": "Installation, Maintenance, and Repair",
+      "occupation_count": 50,
+      "occupations_covered_at_5": 7,
+      "occupations_covered_at_1": 20,
+      "occupations_apex_at_5": 0,
+      "occupation_coverage_share_at_5": 0.14,
+      "total_tasks": 1008,
+      "tasks_covered_at_5": 14,
+      "tasks_covered_at_1": 60,
+      "tasks_apex_at_5": 0,
+      "task_coverage_share_at_5": 0.0139,
+      "domain_benchmarks": [
+        "AssetOpsBench",
+        "PHMForge"
+      ]
+    },
+    {
+      "name": "Business and Financial Operations",
+      "occupation_count": 48,
+      "occupations_covered_at_5": 33,
+      "occupations_covered_at_1": 44,
+      "occupations_apex_at_5": 11,
+      "occupation_coverage_share_at_5": 0.6875,
+      "total_tasks": 994,
+      "tasks_covered_at_5": 211,
+      "tasks_covered_at_1": 450,
+      "tasks_apex_at_5": 43,
+      "task_coverage_share_at_5": 0.2123,
+      "domain_benchmarks": [
+        "APEX-1",
+        "APEX-Accounting",
+        "APEX-Agents",
+        "AutomationBench",
+        "CRMArena-Pro",
+        "EnterpriseOps-Gym",
+        "PRBench",
+        "SpreadsheetBench 2",
+        "The Agent Company",
+        "tau3-Banking"
+      ]
+    },
+    {
+      "name": "Arts, Design, Entertainment, Sports, and Media",
+      "occupation_count": 40,
+      "occupations_covered_at_5": 13,
+      "occupations_covered_at_1": 25,
+      "occupations_apex_at_5": 0,
+      "occupation_coverage_share_at_5": 0.325,
+      "total_tasks": 806,
+      "tasks_covered_at_5": 56,
+      "tasks_covered_at_1": 170,
+      "tasks_apex_at_5": 0,
+      "task_coverage_share_at_5": 0.0695,
+      "domain_benchmarks": [
+        "Graphic-Design-Bench"
+      ]
+    },
+    {
+      "name": "Computer and Mathematical",
+      "occupation_count": 36,
+      "occupations_covered_at_5": 29,
+      "occupations_covered_at_1": 35,
+      "occupations_apex_at_5": 11,
+      "occupation_coverage_share_at_5": 0.8056,
+      "total_tasks": 770,
+      "tasks_covered_at_5": 173,
+      "tasks_covered_at_1": 397,
+      "tasks_apex_at_5": 22,
+      "task_coverage_share_at_5": 0.2247,
+      "domain_benchmarks": [
+        "ALE-Bench",
+        "APEX-SWE",
+        "EnterpriseOps-Gym",
+        "SWE-Lancer",
+        "SWE-bench Verified",
+        "SciCode",
+        "Terminal-Bench 2.1",
+        "The Agent Company"
+      ]
+    },
+    {
+      "name": "Personal Care and Service",
+      "occupation_count": 31,
+      "occupations_covered_at_5": 0,
+      "occupations_covered_at_1": 6,
+      "occupations_apex_at_5": 0,
+      "occupation_coverage_share_at_5": 0.0,
+      "total_tasks": 617,
+      "tasks_covered_at_5": 0,
+      "tasks_covered_at_1": 22,
+      "tasks_apex_at_5": 0,
+      "task_coverage_share_at_5": 0.0,
+      "domain_benchmarks": []
+    },
+    {
+      "name": "Protective Service",
+      "occupation_count": 26,
+      "occupations_covered_at_5": 0,
+      "occupations_covered_at_1": 6,
+      "occupations_apex_at_5": 0,
+      "occupation_coverage_share_at_5": 0.0,
+      "total_tasks": 522,
+      "tasks_covered_at_5": 0,
+      "tasks_covered_at_1": 18,
+      "tasks_apex_at_5": 0,
+      "task_coverage_share_at_5": 0.0,
+      "domain_benchmarks": []
+    },
+    {
+      "name": "Sales and Related",
+      "occupation_count": 22,
+      "occupations_covered_at_5": 6,
+      "occupations_covered_at_1": 15,
+      "occupations_apex_at_5": 0,
+      "occupation_coverage_share_at_5": 0.2727,
+      "total_tasks": 425,
+      "tasks_covered_at_5": 28,
+      "tasks_covered_at_1": 107,
+      "tasks_apex_at_5": 0,
+      "task_coverage_share_at_5": 0.0659,
+      "domain_benchmarks": [
+        "AutomationBench",
+        "CRMArena-Pro"
+      ]
+    },
+    {
+      "name": "Healthcare Support",
+      "occupation_count": 19,
+      "occupations_covered_at_5": 0,
+      "occupations_covered_at_1": 0,
+      "occupations_apex_at_5": 0,
+      "occupation_coverage_share_at_5": 0.0,
+      "total_tasks": 343,
+      "tasks_covered_at_5": 0,
+      "tasks_covered_at_1": 0,
+      "tasks_apex_at_5": 0,
+      "task_coverage_share_at_5": 0.0,
+      "domain_benchmarks": []
+    },
+    {
+      "name": "Food Preparation and Serving Related",
+      "occupation_count": 16,
+      "occupations_covered_at_5": 0,
+      "occupations_covered_at_1": 4,
+      "occupations_apex_at_5": 0,
+      "occupation_coverage_share_at_5": 0.0,
+      "total_tasks": 319,
+      "tasks_covered_at_5": 0,
+      "tasks_covered_at_1": 7,
+      "tasks_apex_at_5": 0,
+      "task_coverage_share_at_5": 0.0,
+      "domain_benchmarks": []
+    },
+    {
+      "name": "Community and Social Service",
+      "occupation_count": 14,
+      "occupations_covered_at_5": 10,
+      "occupations_covered_at_1": 12,
+      "occupations_apex_at_5": 0,
+      "occupation_coverage_share_at_5": 0.7143,
+      "total_tasks": 292,
+      "tasks_covered_at_5": 41,
+      "tasks_covered_at_1": 93,
+      "tasks_apex_at_5": 0,
+      "task_coverage_share_at_5": 0.1404,
+      "domain_benchmarks": [
+        "CARE-Bench"
+      ]
+    },
+    {
+      "name": "Farming, Fishing, and Forestry",
+      "occupation_count": 12,
+      "occupations_covered_at_5": 0,
+      "occupations_covered_at_1": 0,
+      "occupations_apex_at_5": 0,
+      "occupation_coverage_share_at_5": 0.0,
+      "total_tasks": 220,
+      "tasks_covered_at_5": 0,
+      "tasks_covered_at_1": 0,
+      "tasks_apex_at_5": 0,
+      "task_coverage_share_at_5": 0.0,
+      "domain_benchmarks": []
+    },
+    {
+      "name": "Building and Grounds Cleaning and Maintenance",
+      "occupation_count": 8,
+      "occupations_covered_at_5": 0,
+      "occupations_covered_at_1": 2,
+      "occupations_apex_at_5": 0,
+      "occupation_coverage_share_at_5": 0.0,
+      "total_tasks": 168,
+      "tasks_covered_at_5": 0,
+      "tasks_covered_at_1": 3,
+      "tasks_apex_at_5": 0,
+      "task_coverage_share_at_5": 0.0,
+      "domain_benchmarks": []
+    },
+    {
+      "name": "Legal",
+      "occupation_count": 7,
+      "occupations_covered_at_5": 5,
+      "occupations_covered_at_1": 6,
+      "occupations_apex_at_5": 3,
+      "occupation_coverage_share_at_5": 0.7143,
+      "total_tasks": 123,
+      "tasks_covered_at_5": 33,
+      "tasks_covered_at_1": 59,
+      "tasks_apex_at_5": 15,
+      "task_coverage_share_at_5": 0.2683,
+      "domain_benchmarks": [
+        "APEX-1",
+        "APEX-Agents",
+        "Harvey LAB",
+        "PRBench"
+      ]
+    }
+  ]
+}
